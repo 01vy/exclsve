@@ -1,0 +1,26 @@
+{
+    "name": "Exclsve Repo",
+    "identifier": "com.01vy.exclsve",
+    "apps": [
+        {
+            "name": "Eeevee Spotify",
+            "bundleIdentifier": "com.spotify.client",
+            "developerName": "01vy",
+            "version": "1.0",
+            "downloadURL": "https://github.com/01vy/exclsve/releases/download/IPA_Publish/Eevee.Spotify.Stable.ipa",
+            "localizedDescription": "Spotify patched with Eevee.",
+            "iconURL": "https://cdn-icons-png.flaticon.com/512/14097/14097197.png",
+            "size": 0
+        },
+        {
+            "name": "RegramC",
+            "bundleIdentifier": "com.burbn.instagram",
+            "developerName": "01vy",
+            "version": "1.0",
+            "downloadURL": "https://github.com/01vy/exclsve/releases/download/IPA_Publish/RegramC.ipa",
+            "localizedDescription": "Instagram with Regram Cracked",
+            "iconURL": "https://cdn-icons-png.flaticon.com/512/174/174855.png",
+            "size": 0
+        }
+    ]
+}
